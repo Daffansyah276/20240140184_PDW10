@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #050505;
+    background-image: 
+        linear-gradient(rgba(0, 255, 204, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 204, 0.03) 1px, transparent 1px);
+    background-size: 30px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 30px 15px;
+    color: #e0e0e0;
+    font-family: 'Rajdhani', sans-serif;
+}
+
+.container {
+    background-color: rgba(10, 15, 20, 0.85);
+    backdrop-filter: blur(5px);
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid #00ffcc;
+    box-shadow: 0 0 20px rgba(0, 255, 204, 0.15), inset 0 0 10px rgba(0, 255, 204, 0.05);
+    border-radius: 4px; 
+    position: relative;
+    overflow: hidden;
+}
+
+.container::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 20px; height: 2px;
+    background: #00ffcc;
+    box-shadow: 0 0 10px #00ffcc;
+}
+.container::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 2px; height: 20px;
+    background: #00ffcc;
+    box-shadow: 0 0 10px #00ffcc;
+}
+
+.header {
+    background: linear-gradient(90deg, rgba(0, 255, 204, 0.15) 0%, transparent 100%);
+    padding: 25px 30px;
+    border-bottom: 1px solid #00ffcc;
+    position: relative;
+}
+
+.header h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.4rem;
+    color: #00ffcc;
+    text-shadow: 0 0 8px rgba(0, 255, 204, 0.6);
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.header p {
+    font-size: 0.95rem;
+    color: #00ccff;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+form {
+    padding: 30px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+label {
+    display: block;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #00ffcc;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: rgba(0, 20, 20, 0.6);
+    border: 1px solid #334444;
+    border-left: 3px solid #00ffcc; 
+    color: #00ffcc;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]::placeholder,
+textarea::placeholder {
+    color: #446666;
+    font-weight: 500;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #00ffcc;
+    background-color: rgba(0, 40, 40, 0.8);
+    box-shadow: 0 0 12px rgba(0, 255, 204, 0.3);
+}
+
+textarea {
+    resize: vertical;
+}
+
+select option {
+    background-color: #0a0f14;
+    color: #00ffcc;
+}
+
+.radio-group {
+    background-color: rgba(0, 20, 20, 0.3);
+    padding: 15px;
+    border: 1px dashed #334444;
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.radio-item:last-child {
+    margin-bottom: 0;
+}
+
+.radio-item input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #00ffcc;
+    margin-right: 12px;
+    cursor: pointer;
+}
+
+.radio-item label {
+    margin-bottom: 0;
+    font-weight: 600;
+    cursor: pointer;
+    color: #b0c4c4;
+    letter-spacing: 1px;
+}
+
+button {
+    width: 100%;
+    background-color: transparent;
+    color: #00ffcc;
+    padding: 16px;
+    border: 1px solid #00ffcc;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: 15px;
+    position: relative;
+    overflow: hidden;
+}
+
+button:hover {
+    background-color: #00ffcc;
+    color: #050505;
+    box-shadow: 0 0 20px rgba(0, 255, 204, 0.6);
+}
+
+button:active {
+    transform: scale(0.98);
+}
